@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0368062c9fbf18b409b4a054f14312e9, type: 3}
+  m_Name: catData
+  m_EditorClassIdentifier: 
+  moveSpeed: 1.5
+  animalName: Cat
+  icon: {fileID: 0}
+  minScale: 0.25
+  maxScale: 0.5
+  growDuration: 30
+  lifeDuration: 300
+  states:
+  - stateType: 0
+    rate: 30
+    minRate: 20
+    maxRate: 40
+    cureItemName: "L\xFAa"
+    iconPrefab: {fileID: 2346307977021498732, guid: 621be75bd879df64581cbce1936c13bd, type: 3}
+    surviveDuration: 60
+  - stateType: 1
+    rate: 20
+    minRate: 20
+    maxRate: 40
+    cureItemName: water
+    iconPrefab: {fileID: 6365992207625884162, guid: af2a56bd4aad5034d80022058440b9a9, type: 3}
+    surviveDuration: 30
+  - stateType: 3
+    rate: 35
+    minRate: 30
+    maxRate: 40
+    cureItemName: Milk
+    iconPrefab: {fileID: 6642892104639338488, guid: b54f36cef21389a4390f161e37523b1a, type: 3}
+    surviveDuration: 1000
+  animatorController: {fileID: 9100000, guid: 18fc21accb8e1bc4ead336c64578372f, type: 2}
+  produces:
+  - type: 0
+    produceName: Milk
+    producePrefab: {fileID: 3388738870262129886, guid: 43e18fdc63369174e84364f6efd93da1, type: 3}
+    produceItem: {fileID: 11400000, guid: 3489351ca877adb4b9d3173b9926d790, type: 2}
+    cooldown: 30
+    minCooldown: 30
+    maxCooldown: 40
+    requiredTool: Bucket
